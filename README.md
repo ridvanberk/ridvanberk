@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/banner-dark.png"
+  <img src="./assets/a_wide_dark_sleek_tech_themed_banner_desktop_wal.png"
        alt="Rıdvan Berk - Aspiring Developer"
        width="100%">
 </p>
